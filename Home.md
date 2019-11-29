@@ -18,3 +18,5 @@ BUG_CHANNEL - channel to recieve bug reports
 BUG_LOG_CHANNEL - channel to log bug reports
 LOG_CHANNEL - channel to log status changes`
 
+## Step 4
+* Run the bot _npm i > npm start or node ./index.js_
