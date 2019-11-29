@@ -18,5 +18,3 @@ BUG_CHANNEL - channel to recieve bug reports
 BUG_LOG_CHANNEL - channel to log bug reports
 LOG_CHANNEL - channel to log status changes`
 
-
-
